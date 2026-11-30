@@ -36,11 +36,12 @@ document.querySelector('#app').innerHTML = `
       <div class="hero-copy">
         <p class="eyebrow">HELLO, I'M</p>
         <h1>Dran Magdaraog</h1>
-        <h2>Web Developer &amp; UI/UX Designer</h2>
+        <h2>Full-Stack Web Developer</h2>
 
         <p class="hero-text">
-          I create clean, responsive digital experiences with
-          a focus on usability, simplicity, and thoughtful design.
+          I design, build and deploy fast, user-friendly web apps
+          with React, TypeScript, Node.js and PostgreSQL.
+          Open to remote and work-from-home roles.
         </p>
 
         <div class="hero-buttons">

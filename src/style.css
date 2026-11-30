@@ -328,8 +328,8 @@ img {
 
 .hero-photo {
   width: 100%;
-  max-width: 390px;
-  height: 430px;
+  max-width: 330px;
+  height: 370px;
   justify-self: end;
   overflow: hidden;
   background: #f1f1f1;
@@ -1117,7 +1117,7 @@ img {
   }
 
   .hero-photo {
-    height: 390px;
+    height: 340px;
   }
 
   .about-layout {
@@ -1240,9 +1240,9 @@ img {
 
   .hero-photo {
     width: 100%;
-    max-width: 100%;
-    height: min(110vw, 420px);
-    justify-self: stretch;
+    max-width: 340px;
+    height: min(100vw, 380px);
+    justify-self: start;
   }
 
   .scroll-down {
