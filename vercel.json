@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/cv", "destination": "/resume.pdf" },
+    { "source": "/resume", "destination": "/resume.pdf" }
+  ]
+}
